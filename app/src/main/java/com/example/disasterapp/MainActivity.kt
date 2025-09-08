@@ -49,15 +49,15 @@ class MainActivity : AppCompatActivity() {
 
     private fun generateDummy(): List<Disaster> {
         return listOf(
-            Disaster("Earthquake", "Natural"),
-            Disaster("Flood", "Natural"),
-            Disaster("Fire", "Man-made"),
-            Disaster("Wind", "Natural"),
+            Disaster("Acid Rain", "Natural"),
             Disaster("Landslide", "Natural"),
-            Disaster("Volcanic Eruption", "Natural"),
-            Disaster("War", "Man-made"),
-            Disaster("Nuclear Accident", "Man-made"),
-            Disaster("Terrorist Attack", "Man-made")
+            Disaster("Volcano Eruption", "Natural"),
+            Disaster("Blizzard", "Natural"),
+            Disaster("Tectonic Stride", "Natural"),
+            Disaster("Abrasion", "Natural"),
+            Disaster("Vandalism", "Man-made"),
+            Disaster("Wildfire", "Man-made"),
+            Disaster("Genocide", "Man-made")
         )
     }
 }
